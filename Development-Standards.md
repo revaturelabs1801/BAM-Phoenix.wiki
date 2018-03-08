@@ -5,3 +5,4 @@ Git commit example: `Add new calendar component to the home view.` - Starts with
 DO NOT commit with `git add .` unless it cannot be broken down into different commit summaries.
 
  
+Here is an example of a bad commit: `h3y bb w3 c0mm1tted`
