@@ -1,4 +1,4 @@
-Current Monolith Dependencies:
+`Current Monolith Dependencies:
 AssignForceSyncController -> AssignForceSyncService
 BatchController ->  BatchService BamUserService
 CalendarController -> SubtopicService TopicService 
@@ -71,4 +71,4 @@ UserController(/users)
 /remove/userId -> BamUserService
 /add/userId/batchId -> BamUserService BatchService 
 /notinabatch -> BamUserService
-/recovery -> BamUserService
+/recovery -> BamUserService`
