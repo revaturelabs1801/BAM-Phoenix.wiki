@@ -2,6 +2,6 @@ Development Standards:
 
 Git commit example: `Add new calendar component to the home view.` - Starts with a present tense verb and ends with a period. (Should always be a summary.)
 
-DO NOT commit with 'git add .' unless it cannot be broken down into different commit summaries.
+DO NOT commit with `git add .` unless it cannot be broken down into different commit summaries.
 
  
